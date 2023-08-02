@@ -69,34 +69,33 @@ Stripe API returns error responses with relevant error codes and messages. Alway
   }
 }
 
+This is the end of the JSON example. Now let's discuss the next topic...
+
 ## Rate Limits
 Stripe enforces rate limits to prevent abuse of the API. You can make up to 100 requests per second in test mode and up to 50 requests per second in live mode.
 
 ## Versioning
 Stripe API uses versioning to ensure backward compatibility. Always specify the API version in your requests to avoid unexpected behavior when newer versions are released.
 
-Stripe-Version: 2020-08-27
+`Stripe-Version: 2020-08-27`
 
 ## Examples
-Create a new customer
+**Create a new customer**
 
-POST /v1/customers
-Authorization: Bearer sk_test_yoursecretkeyhere
-Content-Type: application/x-www-form-urlencoded
+`POST /v1/customers`
+`Authorization: Bearer sk_test_yoursecretkeyhere`
+`Content-Type: application/x-www-form-urlencoded`
 
-email=john.doe@example.com&name=John%20Doe
+`email=john.doe@example.com&name=John%20Doe`
 
-Create a new charge
+**Create a new charge**
 
-POST /v1/charges
-Authorization: Bearer sk_test_yoursecretkeyhere
-Content-Type: application/x-www-form-urlencoded
+`POST /v1/charges`
+`Authorization: Bearer sk_test_yoursecretkeyhere`
+`Content-Type: application/x-www-form-urlencoded`
 
-amount=2000&currency=usd&source=tok_visa&description=Test%20Charge
+`amount=2000&currency=usd&source=tok_visa&description=Test%20Charge`
 
 For more detailed information and advanced usage, please refer to the official [Stripe API Documentation](https://stripe.com/docs/api).
 
 This documentation is for illustrative purposes only and may not reflect the latest changes in the Stripe API. Always refer to the official Stripe documentation for up-to-date information.
-
-
-You can copy and paste this entire Markdown document into a `.md` file on GitHub, and it should render correctly as a formatted document. Remember to replace the placeholders (e.g., `yoursecretkeyhere`, `yournamehere`, etc.) with actual values and make any necessary adjustments to match the latest Stripe API changes.
