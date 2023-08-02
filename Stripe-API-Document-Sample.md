@@ -60,6 +60,7 @@ The Stripe API is organized around REST and supports various endpoints for diffe
 
 Stripe API returns error responses with relevant error codes and messages. Always check the HTTP status code and the response body for error information. Example error response:
 
+
 ```json
 {
   "error": {
@@ -68,8 +69,7 @@ Stripe API returns error responses with relevant error codes and messages. Alway
     "param": "card_number"
   }
 }
-
-This is the end of the JSON example. Now let's discuss the next topic...
+```
 
 ## Rate Limits
 Stripe enforces rate limits to prevent abuse of the API. You can make up to 100 requests per second in test mode and up to 50 requests per second in live mode.
